@@ -6,6 +6,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Calendar Versioning](https://calver.org/) of
 the following form: YYYY.0M.0D.
 
+## 2026.11.28
+
+### Added
+- Created test cases for Matrix component `Matrix1LTest` for the constructors, kernel, and Standard methods and `MatrixTest` for the secondary and common methods
+- Designed two different use cases for Matrix component. 'MatrixCalculator' and a 'MatrixGradebook'class that uses Matrix for its representation
+  - 'MatrixCalculator allows for the user to create two matrices, and lets them choose an operation to perform on set matrices.
+  - 'MatrixGradebook' keeps tracks of students' scores and uses Matrix behind the scenes to caluclate scores and sroe them.
+
+
 ## 2026.11.27
 
 ### Updated
