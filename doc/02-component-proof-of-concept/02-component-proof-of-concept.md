@@ -2,7 +2,7 @@
 
 - **Name**: Christopher Ma
 - **Dot Number**: ma.2853
-- **Due Date**: 12/9 @ 1:50 PM EST
+- **Due Date**: 12/9 @ 11:59 PM EST
 
 ## Assignment Overview
 
