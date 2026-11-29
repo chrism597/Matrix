@@ -13,6 +13,11 @@ import org.junit.Test;
 public class MatrixTest {
 
     /**
+     * A 1 x 1 matrix.
+     */
+    private static final double[][] ONE_BY_ONE = { { 5 } };
+
+    /**
      * Tolerance for comparing computed doubles.
      */
     private static final double DELTA = 1e-9;
@@ -83,7 +88,7 @@ public class MatrixTest {
      * The expected {@code toString} of {@code A}.
      */
     private static final String A_STRING = "[    1.00    2.00 ]\n"
-            + "[    3.00    4.00 ]";
+            + "[3.00    4.00 ]";
 
     /**
      * Creates and returns a {@code Matrix1L} with the given entries.
@@ -206,6 +211,15 @@ public class MatrixTest {
     }
 
     @Test
+    public final void testDeterminantOneByOne() {
+        Matrix m = this.createFromArgsTest(ONE_BY_ONE);
+
+        double det = m.determinant();
+
+        assertEquals(ONE_BY_ONE[0][0], det, DELTA);
+    }
+
+    @Test
     public final void testDeterminantSingular() {
         Matrix m = this.createFromArgsTest(SINGULAR);
 
@@ -266,6 +280,16 @@ public class MatrixTest {
     }
 
     @Test
+    public final void testScalarMultiplicationByZero() {
+        Matrix m = this.createFromArgsTest(A);
+        Matrix mExpected = new Matrix1L(2, 2);
+
+        m.scalarMultiplication(0);
+
+        assertEquals(mExpected, m);
+    }
+
+    @Test
     public final void testIsSymmetric() {
         Matrix m = this.createFromArgsTest(WIDE_TIMES_TALL);
         Matrix mExpected = this.createFromArgsTest(WIDE_TIMES_TALL);
@@ -274,6 +298,15 @@ public class MatrixTest {
 
         assertEquals(true, result);
         assertEquals(mExpected, m);
+    }
+
+    @Test
+    public final void testIsSymmetricNonSquare() {
+        Matrix m = this.createFromArgsTest(WIDE);
+
+        boolean result = m.isSymmetric();
+
+        assertEquals(false, result);
     }
 
     @Test
@@ -295,6 +328,15 @@ public class MatrixTest {
     }
 
     @Test
+    public final void testToStringEmpty() {
+        Matrix m = new Matrix1L();
+
+        String result = m.toString();
+
+        assertEquals("", result);
+    }
+
+    @Test
     public final void testEquals() {
         Matrix m = this.createFromArgsTest(A);
         Matrix n = this.createFromArgsTest(A);
@@ -302,6 +344,16 @@ public class MatrixTest {
         boolean result = m.equals(n);
 
         assertEquals(true, result);
+    }
+
+    @Test
+    public final void testEqualsDifferentEntries() {
+        Matrix m = this.createFromArgsTest(A);
+        Matrix n = this.createFromArgsTest(B);
+
+        boolean result = m.equals(n);
+
+        assertEquals(false, result);
     }
 
     @Test
