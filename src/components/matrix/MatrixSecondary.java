@@ -1,3 +1,5 @@
+package components.matrix;
+
 /**
  * Layered implementations of secondary methods for {@code Matrix}. All methods
  * are implemented using only kernel and {@code Standard} methods.

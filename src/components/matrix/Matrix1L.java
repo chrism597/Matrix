@@ -1,3 +1,5 @@
+package components.matrix;
+
 /**
  * {@code Matrix} represented as a 2D array of doubles with stored dimensions,
  * with implementations of primary methods.

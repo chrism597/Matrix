@@ -1,3 +1,5 @@
+package components.matrix;
+
 /**
  * {@code MatrixKernel} enhanced with secondary methods.
  */

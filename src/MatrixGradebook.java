@@ -1,3 +1,6 @@
+import components.matrix.Matrix;
+import components.matrix.Matrix1L;
+
 /**
  * Use case for {@code Matrix}: a gradebook that uses a {@code Matrix} as its
  * representation. Each row is a student and each column is an assignment.
