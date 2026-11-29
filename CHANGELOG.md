@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Calendar Versioning](https://calver.org/) of
 the following form: YYYY.0M.0D.
 
+## 2026.11.27
+
+### Updated
+
+- Changed 'determinant' to handle 0 x 0 matrices, every other method handles such edge cases thus the update. Is now consistent with every other method.
+
 ## 2026.11.26
 
 ## Added
