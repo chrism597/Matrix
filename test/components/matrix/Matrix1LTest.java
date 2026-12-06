@@ -1,3 +1,4 @@
+
 package components.matrix;
 
 import static org.junit.Assert.assertEquals;
@@ -76,6 +77,9 @@ public class Matrix1LTest {
         return m;
     }
 
+    /**
+     * Tests that the no-argument constructor creates a 0 x 0 matrix.
+     */
     @Test
     public final void testNoArgumentConstructor() {
         Matrix m = this.constructorTest();
@@ -84,6 +88,10 @@ public class Matrix1LTest {
         assertEquals(0, m.columns());
     }
 
+    /**
+     * Tests that the constructor creates a matrix with the given rows/columns
+     * with entries of 0.
+     */
     @Test
     public final void testConstructor() {
         Matrix m = new Matrix1L(ROWS, COLUMNS);
@@ -92,6 +100,10 @@ public class Matrix1LTest {
         assertEquals(mExpected, m);
     }
 
+    /**
+     * Tests that newInstance returns an empty matrix and the original remain
+     * unchanged.
+     */
     @Test
     public final void testNewInstance() {
         Matrix m = this.createFromArgsTest(SQUARE);
@@ -103,6 +115,9 @@ public class Matrix1LTest {
         assertEquals(mExpected, m);
     }
 
+    /**
+     * Tests that clear changes a non-empty matrix to a 0 x 0 one.
+     */
     @Test
     public final void testClear() {
         Matrix m = this.createFromArgsTest(SQUARE);
@@ -113,6 +128,9 @@ public class Matrix1LTest {
         assertEquals(mExpected, m);
     }
 
+    /**
+     * Tests transferFrom between different sized matrices.
+     */
     @Test
     public final void testTransferFrom() {
         Matrix m = this.createFromArgsTest(SQUARE);
@@ -126,6 +144,9 @@ public class Matrix1LTest {
         assertEquals(sourceExpected, source);
     }
 
+    /**
+     * Tests changing matrix size to a new size with all entries reset to 0.
+     */
     @Test
     public final void testSetDimensions() {
         Matrix m = this.createFromArgsTest(SQUARE);
@@ -136,6 +157,9 @@ public class Matrix1LTest {
         assertEquals(mExpected, m);
     }
 
+    /**
+     * Tests edge case to reszie the matrix to a 0 x 0 one.
+     */
     @Test
     public final void testSetDimensionsToZero() {
         Matrix m = this.createFromArgsTest(SQUARE);
@@ -146,6 +170,10 @@ public class Matrix1LTest {
         assertEquals(mExpected, m);
     }
 
+    /**
+     * Tests that entry returns the correct value at the last position and
+     * leaves the matrix unchanged.
+     */
     @Test
     public final void testEntry() {
         Matrix m = this.createFromArgsTest(WIDE);
@@ -157,6 +185,9 @@ public class Matrix1LTest {
         assertEquals(mExpected, m);
     }
 
+    /**
+     * Tests that setEntry changes only the one at the given position.
+     */
     @Test
     public final void testSetEntry() {
         Matrix m = this.createFromArgsTest(SQUARE);
@@ -167,6 +198,10 @@ public class Matrix1LTest {
         assertEquals(mExpected, m);
     }
 
+    /**
+     * Tests that rows returns the number of rows and leaves the matrix
+     * unchanged.
+     */
     @Test
     public final void testRows() {
         Matrix m = this.createFromArgsTest(WIDE);
@@ -178,6 +213,10 @@ public class Matrix1LTest {
         assertEquals(mExpected, m);
     }
 
+    /**
+     * Tests that column returns the number of columns and leaves the matrix
+     * unchanged.
+     */
     @Test
     public final void testColumns() {
         Matrix m = this.createFromArgsTest(WIDE);
@@ -189,6 +228,10 @@ public class Matrix1LTest {
         assertEquals(mExpected, m);
     }
 
+    /**
+     * Tests the edge case of a mtraix with 0 rows still keeping its column
+     * count.
+     */
     @Test
     public final void testColumnsZeroRows() {
         Matrix m = new Matrix1L(0, COLUMNS);
