@@ -10,12 +10,7 @@ the following form: YYYY.0M.0D.
 
 ### Added
 
-- Designed a proof of concept for Matrix component
-
-### Updated
-
-- Changed design to include a `toString` method for printing matrices
-- Changed design so `multiply` returns a new matrix instead of updating `this`
+- Designed a proof of concept for Matrix component with a double[][] representation
 
 ## 2026.11.23
 
