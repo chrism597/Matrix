@@ -1,9 +1,11 @@
 import components.standard.Standard;
 
+/**
+ * Matrix Kernel component with primary methods.
+ */
 public interface MatrixKernel extends Standard<Matrix> {
-
     /**
-     * Resizes {@code this} to {@code r} x {@code c} with every entry 0
+     * Resizes {@code this} to {@code r} x {@code c} with every entry 0.
      *
      * @param r
      *            the number of rows
