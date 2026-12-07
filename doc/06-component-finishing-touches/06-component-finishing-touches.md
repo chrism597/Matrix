@@ -1,8 +1,8 @@
 # Portfolio Part 6: Finishing Touches
 
-- **Name**: <!-- TODO: fill with first and last name (e.g., Brutus Buckeye) and delete this comment -->
-- **Dot Number**: <!-- TODO: fill with OSU dot number (e.g., buckeye.17) and delete this comment -->
-- **Due Date**: <!-- TODO: fill out with due date and time (e.g., 10/17 @ 3:10 PM EST) and delete this comment -->
+- **Name**: Christopher Ma
+- **Dot Number**: ma.2853
+- **Due Date**: 12/9 @ 11:59 PM EST
 
 ## Assignment Overview
 
@@ -50,7 +50,6 @@ course, but just knowing about them could set you up for long term success.
 
 ## Assignment Checklist
 
-<!-- TODO: browse the checklist then delete this comment -->
 
 To be sure you have completed everything on this assignment, we have littered
 this document with TODO comments. You can browse all of them in VSCode by
@@ -141,7 +140,6 @@ to see them. If you don't like this workflow, you may try following the
 rebase strategies described [here](https://stackoverflow.com/questions/35790561/working-while-waiting-for-pending-pr)
 and [here](https://stackoverflow.com/questions/18021888/continue-working-on-a-git-branch-after-making-a-pull-request).
 
-<!-- TODO: make a new branch from main then delete this comment -->
 
 ## Assignment Tasks
 
@@ -307,18 +305,18 @@ Take some time to fill them out honestly.
 > complete the portfolio project, how much better (or worse) do you think you
 > understand software development and why?
 
-<!-- TODO: discuss -->
+It definetly has helped me understand how Java is atually used to build something, instead of just creating methods to copp and paste into the lab, this is something we build from the ground up. Once I built the component I was how the layering works. Why kernel interface, an enhanced interface, an abstract secondary class, and a kernel implementation were needed. The secondary methods like, in my case, determinant and matrix multiplication onlu use kernel methods. This means I could change the representation later without rewriting any of them.
 
 > Also, did the portfolio project surface any gaps in your own knowledge of
 > software development. If so, what are those gaps and how did you address them?
 
-<!-- TODO: discuss -->
+I had trouble sort of getting the big picture, how everything connected together. Like how the interface connected with the abstract class then eventially the kernel implementation. But as I worked through the project it made more and more sense. The interfaces defined what the abstract class and kernel methods had to do. Github was another gap, before I only used GitHub features like commit and push, but now I gained more experience with more features. Creating branches, pull requests, and merging branches.
 
 > Finally, as a part of completing the portfolio project, to what extent has
 > your perspective of software development changed, if at all? In other words,
 > is software development something you still enjoy? If not, why not?
 
-<!-- TODO: discuss -->
+For sure is something I still enjoy, I actually like it even more than before. This project has showed that writing code is only part of software development. Before writing code I had to brainstorm, design the interface with contracts, and then write the methods. Then after test the methods. Then document all the changes in the CHANGELOG, and manage my work acros branches and pull requests on GITHUB. Seeing the entire process how everything sort of connected as the project progressed made it feel less boring.
 
 > One of the challenges of completing the portfolio project is picking up a lot
 > of skills on your own. Some of these skills are, of course, software skills.
@@ -326,29 +324,30 @@ Take some time to fill them out honestly.
 > this process. Therefore, the first question is what skills did you pick up
 > through this process?
 
-<!-- TODO: discuss -->
+Time management, and better workflow. In general I just jump straight into assignments and I end up wasting a lot of time doing so. I would complete whatever it was that I was doing and it would not be my best work so i'd need to correct it. This project taught me to slow down, gather my thoughts before just jumping straight in. Make sure every thought and action is intentional and is my best work. This also improved my time management. Allowing me to save time, not having to redo assignemnts. I also got much more comfortable with GitHub. Before this, I mostly just pushed code. During the project, I had to create a separate branch for each part, open pull requests, and merge branches together so later parts could use the interfaces and classes from earlier ones.
 
 > The follow-up question is: could you rephrase these skills you picked up
 > as bullet points that you could put on a resume? Try it below.
 
-<!-- TODO: discuss -->
+- Managed time across a week to complete a six-part project, allocating time throuhgout each day completing these parts.
+- Developed a plan first workflow, brainstorming first before implementing.
+- Used GitHub features such as branches, pull requests, and a versioned CHANGELOG
 
 > Next, how has working on this project affected your career trajectory?
 > In other words, do you now hate the topic you picked? Or, are you even more
 > interested in it? Both outcomes are valuable to your personal development.
 
-<!-- TODO: discuss -->
+Tihs project didn't change what I'm interested in, it made me more confident that I can acheive these goals. Before I only knew Matrices in theory, on paper doing the math. Now I have built some baseline experience building a matrix component and then using the component for realistic scenarios. This gave me some hands-on experience on the math that's behind what I want to do in the future.
 
 > Finally, consider the skills you've picked up and your current career
 > trajectory. What are some things you could do to continue on your
 > career trajectory? Also, who are some mentors you could contact to help
 > you stay on your path?
 
-<!-- TODO: discuss -->
+To continue on my career trajectory, I could join clubs related to my career, robotics club, or any software development related club. This would give me a chance to work on projects outside of class and build more hands-on experience. For mentors I could reach out to advisors/uppderclassmen in those clubs. And professors who teach or research AI.
 
 ### Changelog
 
-<!-- TODO: update CHANGELOG then delete this comment -->
 
 At the end of every assignment, you should update the
 [CHANGELOG.md](../../CHANGELOG.md) file found in the root of the project folder.
@@ -384,7 +383,6 @@ request merge (or at least tag your commits). This is not required.
 
 ### Submission
 
-<!-- TODO: read the submission instructions then delete this comment -->
 
 Assuming that your project is in a GitHub repo somewhere and your changes are on
 a proof-of-concept branch, then what we'll want you to do is create a pull
@@ -436,6 +434,5 @@ If you'd like to give feedback for this assignment (or any assignment, really),
 make use of [this survey][survey]. Your feedback helps make assignments
 better for future students.
 
-<!-- TODO: follow the link to share your feedback then delete this comment -->
 
 [survey]: https://forms.gle/dumXHo6A4Enucdkq9
